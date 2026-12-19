@@ -1,0 +1,11 @@
+LTspice 24.0.12 for Windows
+Circuit: * D:\user\Documents\GitHub\Commercial-Power-Measurement-Adapter\CircuitDesign\ver3\sim_ver3.asc
+Start Time: Sun Sep 15 11:54:49 2024
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.077 seconds.
+
